@@ -84,8 +84,7 @@ decision-agents/
 └── requirements-pipeline.txt # + lightgbm pour le pipeline
 ```
 
-> ⚠️ Les `artifacts/` livrés dans ce zip viennent de **données synthétiques** (pour tester). Remplacez-les par ceux
-> du notebook Kaggle (étape 3.1) avant la soutenance. Le dashboard affiche un bandeau tant que ce n'est pas fait.
+
 
 ---
 
