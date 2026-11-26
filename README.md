@@ -1,6 +1,6 @@
 # Projet 3 · Système multi-agents d'aide à la décision (Favorita)
 
-ISIMA Mahdia · Master 2 Cloud & Big Data
+ISIMA Mahdia · Master 2 Data Science
 
 Plateforme d'aide à la décision : des **agents LLM coopèrent** (LangGraph + Claude) pour analyser les ventes de la
 chaîne Favorita (Kaggle *Store Sales – Time Series Forecasting*), prévoir les 16 prochains jours et produire des
